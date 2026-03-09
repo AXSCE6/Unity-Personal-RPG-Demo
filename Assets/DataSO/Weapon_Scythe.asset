@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e33c8012dbccc94488197711f029ddee, type: 3}
+  m_Name: Weapon_Scythe
+  m_EditorClassIdentifier: 
+  id: 1
+  name: "\u5927\u5B9D\u5251"
+  itemType: 0
+  description: "\u7167\u8138\u4E0A\u547C                 \u653B\u51FB\u529B40"
+  propertyList:
+  - propertyType: 0
+    value: 30
+  icon: {fileID: 21300000, guid: 7c33c10ee52fe314da5b89899b79f356, type: 3}
+  prefab: {fileID: 4388547714143391387, guid: 8e7b3bf23ec4eae4582a57673959d9c8, type: 3}

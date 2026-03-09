@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e33c8012dbccc94488197711f029ddee, type: 3}
+  m_Name: Consumable_Mushroom
+  m_EditorClassIdentifier: 
+  id: 4
+  name: "\u8611\u83C7\u529B"
+  itemType: 1
+  description: "\u7EA2\u4F1E\u4F1E\uFF08\u56DE\u590D\u5C11\u91CF\u8840\u91CF\uFF09"
+  propertyList:
+  - propertyType: 0
+    value: 25
+  icon: {fileID: 21300000, guid: 5eda3d02f28333443bcbaf26d49b89fa, type: 3}
+  prefab: {fileID: 6125395226867432644, guid: 34d53a1b60323c04494fc366ed2184d4, type: 3}
